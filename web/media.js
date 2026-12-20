@@ -1,4 +1,4 @@
-// AI Studios 1.1 • local media, note sections and explicit external links.
+// AI Studios 1.0 • local media, note sections and explicit external links.
 ;(()=>{
   const labels={note:'Notiz aus Tresor',file:'Medien oder PDF',web:'Webseite',folder:'Ordner',base:'Bases-Ansicht'}
   const types={...labels,audio:'Audio',pdf:'PDF',image:'Bild'}

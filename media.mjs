@@ -1,4 +1,4 @@
-// Workflow 1.1 • local vault picker. The server calls this only from its
+// Workflow 1.0 • local vault picker. The server calls this only from its
 // same-origin POST handler. No remote fetch, shell, or Obsidian plugin execution.
 import fs from 'node:fs'
 import {isUtf8} from 'node:buffer'

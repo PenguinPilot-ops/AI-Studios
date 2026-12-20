@@ -1,4 +1,4 @@
-# AI Studios 1.1 Beta
+# AI Studios 1.0
 
 Ein Pixelbüro zum Planen, Zeichnen und Arbeiten mit dem eigenen Codex-Projekt.
 
@@ -25,6 +25,6 @@ Der Projektchat zeigt den ausgewählten Codex-Verlauf. Der Studio-Chat ist eigen
 
 Die Laufzeit verwendet Node.js-Bordmittel. Im Projektordner mit `node --test test.mjs studio-test.mjs live-test.mjs usage-test.mjs` prüfen. Browsertests benötigen zusätzlich Playwright und unter Windows Microsoft Edge. Die lokale MCP-Schnittstelle mit `node mcp.mjs` per stdio in einem vertrauenswürdigen Client starten.
 
-Für die Browserfassung `node build-web.mjs dist /pfad/zur/AI-Studios-1.1.zip` ausführen. Ein leeres Ziel verwenden und nur dist im Stamm einer eigenen HTTPS-Domain bereitstellen. Die ZIP muss aus einer sauberen Quellkopie ohne persönliche Daten stammen. Die Webfassung benötigt keinen Node-Server. Fehlerberichte bitte nur mit reproduzierbaren Schritten und bereinigten Beispieldaten teilen.
+Für die Browserfassung `node build-web.mjs dist /pfad/zur/AI-Studios-1.0.zip` ausführen. Ein leeres Ziel verwenden und nur dist im Stamm einer eigenen HTTPS-Domain bereitstellen. Die ZIP muss aus einer sauberen Quellkopie ohne persönliche Daten stammen. Die Webfassung benötigt keinen Node-Server. Fehlerberichte bitte nur mit reproduzierbaren Schritten und bereinigten Beispieldaten teilen.
 
 Der Programmcode steht unter der MIT-Lizenz in LICENSE. Die enthaltenen Büro- und Figurengrafiken sind für die Veröffentlichung mit AI Studios freigegeben. Für unabhängige Nutzung der Grafiken wird hier keine gesonderte Lizenz erteilt.

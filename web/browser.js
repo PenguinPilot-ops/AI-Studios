@@ -57,8 +57,8 @@
  }
  document.addEventListener('DOMContentLoaded',()=>{
    const $=s=>document.querySelector(s)
-   $('#right').innerHTML='<section class="browserInfo"><span>WEB · 1.1 BETA</span><h2>Dein Studio</h2><p>Diese Tafel gehört zu deinem Browserprofil. Sie wird hier automatisch gespeichert. Beim Löschen der Websitedaten geht sie verloren.</p><button id="saveView">Ansicht als PNG sichern</button><button id="sampleTeam">Beispielteam ansehen</button></section>'+
-   '<section class="browserInfo local"><span>LOKALE VERSION</span><h2>Mit Codex arbeiten</h2><p>Für Projektchat, Live-Feed und Tokenanzeige brauchst du die lokale Version und dein eigenes Codex-Konto.</p><a download href="/AI-Studios-1.1.zip">AI Studios herunterladen</a><p>ZIP entpacken und unter Windows <b>Start.cmd</b> öffnen. Anleitung und Quellcode liegen bei.</p></section>'
+   $('#right').innerHTML='<section class="browserInfo"><span>WEB · 1.0</span><h2>Dein Studio</h2><p>Diese Tafel gehört zu deinem Browserprofil. Sie wird hier automatisch gespeichert. Beim Löschen der Websitedaten geht sie verloren.</p><button id="saveView">Ansicht als PNG sichern</button><button id="sampleTeam">Beispielteam ansehen</button></section>'+
+   '<section class="browserInfo local"><span>LOKALE VERSION</span><h2>Mit Codex arbeiten</h2><p>Für Projektchat, Live-Feed und Tokenanzeige brauchst du die lokale Version und dein eigenes Codex-Konto.</p><a download href="/AI-Studios-1.0.zip">AI Studios herunterladen</a><p>ZIP entpacken und unter Windows <b>Start.cmd</b> öffnen. Anleitung und Quellcode liegen bei.</p></section>'
    $('#saveView').onclick=()=>$('[data-do="export"]').click()
    $('#sampleTeam').onclick=()=>window.previewStudio(!document.body.classList.contains('demo'))
    const label=()=>{$('#sampleTeam').textContent=document.body.classList.contains('demo')?'Beispiele beenden':'Beispielteam ansehen'}

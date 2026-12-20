@@ -27,9 +27,9 @@ for(const path of fs.readdirSync(join(web,'c2'),{recursive:true})){
   fs.copyFileSync(join(web,'c2',file),to)
 }
 fs.copyFileSync(join(web,'c2','codex.png'),join(dest,'codex.png'))
-if(process.argv[3])fs.copyFileSync(process.argv[3],join(dest,'AI-Studios-1.1.zip'))
+if(process.argv[3])fs.copyFileSync(process.argv[3],join(dest,'AI-Studios-1.0.zip'))
 else for(const file of ['index.html','setup.js','browser.js']){
   const path=join(dest,file)
-  fs.writeFileSync(path,fs.readFileSync(path,'utf8').replaceAll('/AI-Studios-1.1.zip','/source.txt').replaceAll(' download href',' href').replaceAll('" download>','">').replaceAll('herunterladen','bezugsquelle öffnen'))
+  fs.writeFileSync(path,fs.readFileSync(path,'utf8').replaceAll('/AI-Studios-1.0.zip','/source.txt').replaceAll(' download href',' href').replaceAll('" download>','">').replaceAll('herunterladen','bezugsquelle öffnen'))
   fs.writeFileSync(join(dest,'source.txt'),'Der Betreiber hat für diese Instanz keinen lokalen Download bereitgestellt.')
 }

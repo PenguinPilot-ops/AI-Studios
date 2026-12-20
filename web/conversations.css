@@ -1,4 +1,4 @@
-/* Beta 1.1 • conversations, assignment and activity stay separate. */
+/* 1.0 • conversations, assignment and activity stay separate. */
 #side .tabs{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:4px;padding:4px;margin:10px 12px}
 #side .tabs button[aria-controls]{padding:7px 5px;line-height:1.2;font-size:14px;gap:6px;min-width:0;justify-content:flex-start;padding-left:9px}
 .tabs button span{text-align:left}

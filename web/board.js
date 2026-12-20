@@ -248,7 +248,7 @@
     let boards=[], current='', changing=false, loadingBoards=false
     const file = find('[type=file]'), picker = find('[type=color]'), width = find('[type=range]')
     const task = /^\s*[-*+]\s+\[([ xX])\]\s?/
-    // Beta 1.1 uses checkbox state for task colours. Leave archived Alpha as drawn.
+    // 1.0 uses checkbox state for task colours. Leave archived Alpha as drawn.
     const usesTaskColors = () => db.board==='bugs'||db.board==='beta'
     const taskColor = done => done?'#50dc91':'#f05b6d'
     const presets = ['#ffcb87','#ff8379','#ffab61','#ffd272','#68efd2','#63bbff','#ad95ff']

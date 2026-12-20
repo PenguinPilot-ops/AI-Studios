@@ -1,4 +1,4 @@
-/* Workflow 1.1 • local media */
+/* Workflow 1.0 • local media */
 .wm-dialog{width:min(540px,94vw);padding:clamp(14px,3vw,24px);max-height:90dvh;overflow:auto;scrollbar-width:thin}
 .wm-dialog header,.wm-line,.wm-list button{display:flex;align-items:center;justify-content:space-between;gap:12px}
 .wm-dialog h2{margin:0;font-size:21px;overflow-wrap:anywhere}

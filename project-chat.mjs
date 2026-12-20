@@ -1,4 +1,4 @@
-// AI Studios 1.1. Narrow project-only bridge. The browser never supplies CLI
+// AI Studios 1.0. Narrow project-only bridge. The browser never supplies CLI
 // options, a system path, an RPC method, a thread ID or a pagination cursor.
 import {readFileSync} from 'node:fs'
 import {join} from 'node:path'
@@ -42,7 +42,7 @@ function open(root) {
     })
   }
   const rpc={call,close,async init(){
-    await call('initialize',{clientInfo:{name:'ai_studios_chat',title:'AI Studios',version:'1.1'},capabilities:{experimentalApi:true}})
+    await call('initialize',{clientInfo:{name:'ai_studios_chat',title:'AI Studios',version:'1.0'},capabilities:{experimentalApi:true}})
     write({method:'initialized'})
   }}
   for(const s of [proc,proc.stdin,proc.stdout])s.on('error',close)

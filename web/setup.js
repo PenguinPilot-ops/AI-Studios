@@ -17,7 +17,7 @@
  '<h2 id="welcomeTitle" tabindex="-1"></h2><section><p>Gib deiner Studioleitung und deiner Assistenz eigene Namen. Du kannst sie später in den Einstellungen ändern.</p>'+
  ['codex','herbert'].map((id,i)=>'<label class="person"><img alt="" src="/c2/lead/'+id+'/neutral.png"><span>'+(i?'Assistenz · Herbert':'Leitung · Codex')+'<input autocomplete="off" maxlength="24" name="'+id+'" required></span></label>').join('')+
  '</section><section hidden><p id="context"></p><div id="options"><button type="button" id="discover">Projektchats suchen</button><div hidden id="choices"><select aria-label="Projektchat"></select><label class="consent"><input type="checkbox"> Diesen Chat mit diesem lokalen Studio verknüpfen und den Verlauf beim Start automatisch laden.</label></div></div>'+
- '<a hidden href="/AI-Studios-1.1.zip" download>Lokale Version herunterladen · ZIP</a></section>'+
+ '<a hidden href="/AI-Studios-1.0.zip" download>Lokale Version herunterladen · ZIP</a></section>'+
  '<section hidden><p>Deine erste Idee braucht nur eine Karte.</p><ol><li><b>Neu</b> öffnet die Auswahl für Bubbles, Notizen und Aufgaben.</li><li>Ziehe eine Karte an ihren Platz. Mit dem <b>Pinsel</b> zeichnest du direkt auf der Tafel.</li><li>Mit <b>Workspace</b> füllt die Tafel das Fenster.</li></ol><p id="where"></p></section>'+
  '<p role="status" id="notice"></p><footer><button type="button" id="skip">Überspringen</button><button type="button" id="back">Zurück</button><button class="primary">Weiter</button></footer></form>'
  document.body.append(box)
