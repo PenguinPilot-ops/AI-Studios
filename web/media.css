@@ -1,0 +1,32 @@
+/* Workflow 1.1 • local media */
+.wm-dialog{width:min(540px,94vw);padding:clamp(14px,3vw,24px);max-height:90dvh;overflow:auto;scrollbar-width:thin}
+.wm-dialog header,.wm-line,.wm-list button{display:flex;align-items:center;justify-content:space-between;gap:12px}
+.wm-dialog h2{margin:0;font-size:21px;overflow-wrap:anywhere}
+.wm-close{padding:0 10px;font-size:26px;color:var(--a)}
+.wm-dialog fieldset{margin:14px 0 0;padding:0;border:none;min-width:0}
+.wm-dialog p,.wm-dialog label,.wm-path{display:block;color:#dbd1ec;font-size:14px;line-height:1.55;overflow-wrap:anywhere}
+.wm-dialog select,.wm-dialog input{width:100%;margin:7px 0 10px;padding:11px 12px;min-width:0;font-size:16px}
+.wm-dialog select.wm-category{margin-top:0;font-weight:600;background:#3a294c;border-color:#745379}
+.wm-dialog label,.wm-dialog p,.wm-dialog strong{margin:9px 0}
+.wm-line{justify-content:flex-start;gap:7px;min-height:34px}
+.wm-dialog .wm-back{font-size:14px;color:var(--a);flex-shrink:0;padding:6px}
+.wm-dialog .wm-list,.wm-dialog pre{max-height:min(34dvh,350px);overflow:auto;border-radius:10px;scrollbar-width:thin;background:#171125;border:1px solid #554262;padding:6px}
+.wm-dialog .wm-list button{width:100%;font-size:15px;text-align:left;overflow-wrap:anywhere;padding:10px}
+.wm-dialog .wm-list button:hover{background:#463652}
+.wm-list small{font-size:13px;font-weight:500;white-space:nowrap;color:#cebbef}
+.wm-dialog .wm-primary{display:block;width:100%;border-radius:8px;background:var(--a);color:var(--bg);text-align:center;text-decoration:none;padding:11px;margin-top:16px;font-weight:700}
+.wm-dialog .wm-primary:hover:not(:disabled){background:#ffdeaf}
+.wm-dialog .wm-primary:disabled{background:#50415f;color:#eee}
+.wm-dialog pre{white-space:pre-wrap;overflow-wrap:anywhere;padding:13px;line-height:1.55;font:15px/1.5 "Segoe UI",sans-serif;user-select:text;margin:6px 0}
+.wm-dialog .wm-limit{font-size:13px;color:var(--muted);text-align:center;margin-bottom:0}
+.wm-dialog .wm-error:not(:empty){font-size:14px;color:#ffadc1;margin-top:14px}
+.wm-dialog .wm-open{display:inline-block;font-size:15px;margin-top:15px}
+.wm-dialog audio{width:100%;display:block}
+.wf-card[data-kind] .wf-content.wm-card{flex-direction:column;justify-content:center;align-items:flex-start;gap:6px;background:linear-gradient(130deg,color-mix(in srgb,var(--tone) 14%,#251a35),#251a35);padding:12px 16px;border:1.5px solid var(--tone);border-left-width:4px}
+.wm-card :is(b,span,small){display:block;max-width:100%;overflow:hidden;white-space:nowrap;text-overflow:ellipsis}
+.wm-card b{font-size:19px;color:white}
+.wm-card small{color:#d5c9e6;letter-spacing:1.2px;font:600 13px "Segoe UI",sans-serif;text-transform:uppercase}
+.wm-card span{font-size:14px;color:var(--tone)}
+.wm-card button{color:var(--a);background:#22152e;margin-top:2px}
+.wf-overview .wm-card :is(button,small,span){display:none}
+.wf-overview .wm-card b{font-size:clamp(19px,calc(11px / var(--wf-zoom)),32px)}

@@ -1,0 +1,16 @@
+data/
+hooks.vorschlag.json
+node_modules/
+*.log
+.env*
+Workflow/
+runtime/
+.codex/
+Assets/
+Herbert/
+Eingang/
+Exporte/
+Codex-Uebergabe/
+*.exe
+*.lnk
+Doku/MCP-lokal.json

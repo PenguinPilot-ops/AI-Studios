@@ -1,0 +1,35 @@
+.wf-tools,.wf-actions{overflow-x:auto;scrollbar-width:thin;scrollbar-color:#77638a transparent}
+.wf-tools{gap:clamp(2px,.58cqw,10px)}
+.wf-tools>button[data-do=mark] span,.wf-tools>button[data-do=text] span{display:inline}
+.wf-tools [data-do=mark] svg,.wf-tools [data-do=text] svg{color:#91e7ff}
+@container(max-width:620px){
+  .wf-tools [data-do=mark],.wf-tools [data-do=text]{font-size:12px;gap:4px;padding-inline:5px}
+}
+.wf-actions{z-index:4;max-width:calc(100% - 18px);gap:2px;box-shadow:0 6px 16px #0f09267a}
+.wf-total{color:#88f5e4;font-size:13px;white-space:nowrap;margin-inline:8px}
+.wf-total:empty{display:none}
+.wf-menu:not(.wf-palette){width:min(230px,94%);scrollbar-width:thin;scrollbar-color:#77638a transparent}
+.wf-menu:is([data-menu=align],[data-menu=direction]){top:calc(var(--wf-head) + var(--wf-tools) + 52px);max-height:calc(100% - var(--wf-head) - var(--wf-tools) - 65px)}
+.wf-menu[data-menu=tools]{left:auto;right:9px}
+.wf-menu button[aria-pressed=true],.wf-readonly .wf-tools [data-do=tools]{background:#244858;color:#92fff1}
+.wf-menu button[aria-pressed=true]::after{content:'✓';margin-left:auto}
+.wf-marquee{position:absolute;z-index:4;background:#64ddff22;outline:calc(1.5px / var(--wf-zoom)) solid #74dfff;pointer-events:none}
+.wf-surface[data-tool=mark],.wf-surface[data-tool=mark] .wf-card{cursor:crosshair}
+.wf-surface[data-tool=mark] .wf-card *{pointer-events:none!important}
+.wf-readonly .wf-resize,.wf-locked .wf-resize{display:none}
+.wf-readonly .wf-card{cursor:grab}
+.wf-locked{cursor:default}
+.wf-locked::after{content:'◆';color:#ffcb87;position:absolute;right:7px;top:3px}
+.wf-export{width:min(390px,94vw);padding:24px;color:#f8f5ff;border:1px solid #735b84;background:#251c38;border-radius:16px}
+.wf-export::backdrop{background:#08041399}
+.wf-export form{display:grid;gap:15px}
+.wf-export h2,.wf-export p{margin:0}
+.wf-export p{font-size:14px;line-height:1.55;color:#cac3dd}
+.wf-export label,.wf-export form div{display:flex;align-items:center;gap:10px}
+.wf-export form div{justify-content:flex-end}
+.wf-export :is(button,select){padding:9px 12px;border:1px solid #7c678e;background:#34254a;color:inherit;border-radius:7px}
+.wf-export select{margin-left:auto}
+.wf-export button[type=button]{background:#ffcb87;color:#241a31}
+.wf-editor:has([data-menu=add]:not([hidden])) .wf-empty{display:none}
+@container(max-width:1110px){.wf-tools>button:not([data-do=add],[data-do=mark],[data-do=text]) span{display:none}}
+@container(max-width:620px){.wf-actions button span{display:none}.wf-actions button{min-width:28px;padding:0 5px}.wf-total{font-size:12px;margin:0 3px}.wf-tools{padding-inline:4px;gap:2px}}

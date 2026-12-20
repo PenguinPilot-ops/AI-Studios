@@ -1,0 +1,254 @@
+{
+  "codex": "codex.png",
+  "herbert": "herbert.png",
+  "missing": "missing.png",
+  "empty": [
+    "empty1.png",
+    "empty2.png",
+    "empty3.png",
+    "empty4.png",
+    "empty5.png",
+    "empty6.png",
+    "empty7.png",
+    "empty8.png",
+    "empty9.png",
+    "empty10.png",
+    "empty11.png",
+    "empty12.png",
+    "empty13.png",
+    "empty14.png",
+    "empty15.png"
+  ],
+  "roles": {
+    "1": {
+      "name": "Grafik",
+      "file": "K1.png",
+      "screen": {
+        "x": 12.76,
+        "y": 32.422,
+        "w": 44.01,
+        "h": 28.906
+      }
+    },
+    "2": {
+      "name": "Debug",
+      "file": "K2.png",
+      "screen": {
+        "x": 47.656,
+        "y": 32.422,
+        "w": 42.708,
+        "h": 29.297
+      }
+    },
+    "3": {
+      "name": "Sound",
+      "file": "K3.png",
+      "screen": {
+        "x": 10.417,
+        "y": 30.273,
+        "w": 44.01,
+        "h": 29.102
+      }
+    },
+    "4": {
+      "name": "Canvas",
+      "file": "K4.png",
+      "screen": {
+        "x": 47.917,
+        "y": 30.469,
+        "w": 42.318,
+        "h": 28.516
+      }
+    },
+    "5": {
+      "name": "Codex",
+      "file": "K5.png",
+      "screen": {
+        "x": 12.37,
+        "y": 28.125,
+        "w": 41.406,
+        "h": 28.906
+      }
+    },
+    "6": {
+      "name": "Herbert",
+      "file": "K6.png",
+      "screen": {
+        "x": 46.615,
+        "y": 25.391,
+        "w": 43.75,
+        "h": 26.563
+      }
+    },
+    "7": {
+      "name": "Animation",
+      "file": "K7.png",
+      "screen": {
+        "x": 9.896,
+        "y": 30.273,
+        "w": 43.62,
+        "h": 25.391
+      }
+    },
+    "8": {
+      "name": "QA",
+      "file": "K8.png",
+      "screen": {
+        "x": 48.828,
+        "y": 29.492,
+        "w": 37.76,
+        "h": 27.539
+      }
+    },
+    "9": {
+      "name": "Quellen",
+      "file": "K9.png",
+      "screen": {
+        "x": 11.589,
+        "y": 29.492,
+        "w": 43.359,
+        "h": 29.297
+      }
+    },
+    "10": {
+      "name": "Betrieb",
+      "file": "K10.png",
+      "screen": {
+        "x": 46.745,
+        "y": 29.688,
+        "w": 44.141,
+        "h": 30.664
+      }
+    },
+    "11": {
+      "name": "Build",
+      "file": "K11.png",
+      "screen": {
+        "x": 11.849,
+        "y": 27.734,
+        "w": 39.714,
+        "h": 29.102
+      }
+    },
+    "12": {
+      "name": "Support",
+      "file": "K12.png",
+      "screen": {
+        "x": 50.521,
+        "y": 26.953,
+        "w": 40.495,
+        "h": 27.734
+      }
+    },
+    "13": {
+      "name": "Doku",
+      "file": "K13.png",
+      "screen": {
+        "x": 9.375,
+        "y": 27.734,
+        "w": 43.359,
+        "h": 27.539
+      }
+    },
+    "14": {
+      "name": "Release",
+      "file": "K14.png",
+      "screen": {
+        "x": 51.432,
+        "y": 28.711,
+        "w": 39.453,
+        "h": 27.93
+      }
+    },
+    "15": {
+      "name": "Datenschutz",
+      "file": "K15.png",
+      "screen": {
+        "x": 10.938,
+        "y": 27.539,
+        "w": 42.188,
+        "h": 28.906
+      }
+    },
+    "16": {
+      "name": "Analyse",
+      "file": "K16.png",
+      "screen": {
+        "x": 51.823,
+        "y": 28.32,
+        "w": 40.885,
+        "h": 27.344
+      }
+    },
+    "17": {
+      "name": "Planung",
+      "file": "K17.png",
+      "screen": {
+        "x": 10.807,
+        "y": 29.883,
+        "w": 43.49,
+        "h": 29.102
+      }
+    },
+    "18": {
+      "name": "Performance",
+      "file": "K18.png",
+      "screen": {
+        "x": 48.828,
+        "y": 30.078,
+        "w": 42.057,
+        "h": 28.32
+      }
+    },
+    "19": {
+      "name": "Lokalisierung",
+      "file": "K19.png",
+      "screen": {
+        "x": 10.677,
+        "y": 29.492,
+        "w": 43.359,
+        "h": 32.422
+      }
+    },
+    "20": {
+      "name": "Recruiting",
+      "file": "K20.png",
+      "screen": {
+        "x": 50.26,
+        "y": 31.641,
+        "w": 42.448,
+        "h": 28.125
+      }
+    },
+    "21": {
+      "name": "Wiener",
+      "file": "K21.png",
+      "screen": {
+        "x": 11.719,
+        "y": 30.273,
+        "w": 43.099,
+        "h": 25.977
+      }
+    },
+    "22": {
+      "name": "Goth",
+      "file": "K22.png",
+      "screen": {
+        "x": 47.786,
+        "y": 28.516,
+        "w": 41.797,
+        "h": 28.516
+      }
+    },
+    "23": {
+      "name": "Emo",
+      "file": "K23.png",
+      "screen": {
+        "x": 11.068,
+        "y": 28.32,
+        "w": 44.922,
+        "h": 32.031
+      }
+    }
+  }
+}

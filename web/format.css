@@ -1,0 +1,48 @@
+/* Follows a card in both the office and the large workspace. */
+.wf-format-open .wf-actions{display:none}
+.wf-format{
+  position:absolute;z-index:9;display:flex;align-items:center;gap:3px;
+  width:max-content;max-width:calc(100% - 10px);padding:6px;overflow-x:auto;
+  border:1px solid #735b84;border-radius:12px;
+  background:linear-gradient(180deg,#392c4e,#2c223f);
+  box-shadow:0 6px 20px #0e071c77;scrollbar-width:thin;scrollbar-color:#77638a transparent;
+  color:#eeeaff;font:600 15px/1.2 "Segoe UI",sans-serif;user-select:none
+}
+.wf-format :is(button,input,select,label){
+  flex:none;display:inline-flex;align-items:center;justify-content:center;
+  height:36px;border-radius:7px;min-width:32px;font:inherit;color:inherit;
+  background:none;border:1px solid transparent;padding:0 7px;cursor:pointer
+}
+.wf-format select{font-size:14px;padding:0 4px;max-width:145px}
+.wf-format select option{background:#2b203c;color:#eeeaff}
+.wf-format input[type=number]{width:61px;text-align:right;cursor:text;border-color:#665479;background:#241933}
+.wf-format small{padding-right:7px;margin-right:3px;border-right:1px solid #796383;color:#ddd5ec}
+.wf-format :is(button,select,label):hover{background:#604b70}
+.wf-format button[aria-pressed=true]{color:var(--wf-gold,#ffcb87);background:#553c42;border-color:#b3855f}
+.wf-format strong{font-weight:900}
+.wf-format label{position:relative;font-weight:800}
+.wf-format label:after{content:"";position:absolute;bottom:2px;width:18px;height:4px;background:var(--swatch);border-radius:1px}
+.wf-format label input{position:absolute;inset:0;width:100%;height:100%;opacity:0}
+.wf-format label:focus-within{outline:2px solid #ffcb87}
+.wf-format button mark,.wf-text mark{background:#ffcb87;color:#281936;border-radius:2px;padding:0 1px}
+.wf-format button[data-format=done]{position:sticky;right:0;color:#83efd5;background:#2e3c4a;box-shadow:0 0 0 5px #312641}
+.wf-format button[data-format=done]:hover{background:#365653}
+.wf-text strong{font-weight:800}
+.wf-text .wf-h1{font-size:1.35em}
+.wf-text .wf-h2{font-size:1.15em}
+.wf-text b>.wf-h2{font-size:1em}
+.wf-text .wf-h3{font-size:1.07em}
+.wf-text .wf-h4{font-size:1em}
+.wf-text .wf-h5{font-size:.94em}
+.wf-text .wf-h6{font-size:.88em}
+.wf-text code{background:#140e24b3;border-radius:3px;color:#eed5ff;font:normal .94em Consolas,monospace;padding:1px 3px}
+.wf-text a[href]{
+  display:inline;min-width:0;height:auto;padding:0;color:#b9daff;font:inherit;
+  text-decoration:underline;text-underline-offset:.15em;white-space:normal;overflow-wrap:anywhere;cursor:pointer
+}
+@container (max-width:740px){
+  .wf-format{padding:4px;gap:2px;scroll-padding-right:46px}
+  .wf-format select{max-width:115px;font-size:13px}
+  .wf-format :is(button,label){padding-inline:6px;min-width:34px}
+  .wf-format:not(.wf-format-strip){flex-wrap:wrap;justify-content:center;row-gap:4px}
+}

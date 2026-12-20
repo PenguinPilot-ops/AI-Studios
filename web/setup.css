@@ -1,0 +1,25 @@
+#welcome{color:#fff3ec;background:linear-gradient(145deg,#332343,#19152a 74%);width:min(510px,94vw);padding:0;border:1px solid #815d96;border-radius:20px;box-shadow:0 20px 90px #07021dc9;max-height:94dvh;overflow:auto;line-height:1.45;font:16px/1.48 system-ui,sans-serif}
+#welcome::backdrop{background:#09061abe;backdrop-filter:blur(5px)}
+#welcome form{padding:clamp(18px,4vw,32px)}
+#welcome header,#welcome footer,#welcome .person,#welcome .consent{display:flex;align-items:center;gap:12px}
+#welcome header{justify-content:space-between;font-size:14px;color:#91efdf;font-weight:700;letter-spacing:.07em}
+#welcome .wbar{height:4px;background:#574461;margin:12px 0 23px;border-radius:2px}
+#welcome .wbar i{display:block;height:100%;background:#76e6d5;border-radius:inherit;transition:width .23s}
+#welcome h2{font-size:clamp(23px,4vw,29px);line-height:1.16;letter-spacing:-.03em;margin:0;outline:none}
+#welcome p,#welcome li{color:#d8cde4;margin:12px 0 18px}
+#welcome ol{padding-left:22px}
+#welcome li::marker,#welcome a{color:#94f3de}
+#welcome .person{background:#ffffff08;border:1px solid #5b456d;padding:11px 15px 11px 6px;border-radius:12px;margin:12px 0;color:#ebd5fa;font-size:14px}
+#welcome img{width:24%;height:90px;object-fit:contain}
+#welcome .person span{flex:1;min-width:0}
+#welcome input:not([type=checkbox]),#welcome select{border:1px solid #785f91;width:100%;font:inherit;font-size:16px;margin:6px 0 0;padding:9px 10px;color:white;background:#140f25;border-radius:8px;box-sizing:border-box}
+#welcome input:focus,#welcome select:focus,#welcome button:focus-visible{outline:2px solid #83e9da}
+#welcome button{font:600 15px system-ui;color:#e3d8ef;background:#453553;padding:12px 15px;border-radius:10px;border:none;cursor:pointer}
+#welcome .primary{background:#ffcb87;color:#29132c;margin-left:auto}
+#welcome button:hover{filter:brightness(1.13)}
+#welcome [hidden]{display:none!important}
+#welcome .consent{margin:12px 0;align-items:start;font-size:15px}
+#welcome [type=checkbox]{width:22px;height:22px;accent-color:#73f0cf;flex:none}
+#welcome #notice{color:#ffcc90;font-size:15px}
+#welcome footer{margin-top:24px}
+.lead .bio strong,.tabs button span{overflow:hidden;text-overflow:ellipsis;white-space:nowrap;min-width:0}

@@ -1,0 +1,114 @@
+<!doctype html>
+<html lang="de">
+<head>
+  <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+  <title>AI Studios · Projektbüro</title>
+  <link rel="icon" href="/codex.png">
+  <link rel="stylesheet" href="studio.css"><link rel="stylesheet" href="editor.css"><link rel="stylesheet" href="chat.css">
+  <link rel="stylesheet" href="conversations.css">
+  <link rel="stylesheet" href="usage.css">
+  <link rel="stylesheet" href="format.css"><link rel="stylesheet" href="media.css"><link rel="stylesheet" href="workflow-tools.css">
+  <link rel="stylesheet" href="setup.css">
+</head>
+<body>
+<header id="top">
+  <div class="brand"><svg width="35" height="35" viewBox="0 0 32 32"><path fill="var(--a)" d="M13 1h6v4h-2v3h8v3h3v3h3v9h-3v3h-4v3H8v-3H4v-3H1v-9h3v-3h3V8h8V5h-2z"/><path fill="#13132a" d="M6 13h20v10H6z"/><path fill="#93ffed" d="M10 16h3v5h-3zm9 0h3v5h-3z"/></svg><span>AI Studios</span></div>
+  <nav aria-label="Arbeitsbereich">
+    <button id="office" class="on"><i data-i="office"></i>Büro</button>
+    <button id="workspace"><i data-i="board"></i>Workspace</button>
+  </nav>
+  <button id="search" aria-label="Karte, Agent oder Befehl suchen" aria-keyshortcuts="Control+k Meta+k"><i data-i="search"></i><span>Karte, Agent oder Befehl suchen</span><kbd>Strg K</kbd></button>
+  <div class="toolsTop">
+    <button id="viewOptions" aria-label="Ansicht"><i data-i="view"></i><span>Ansicht</span><i data-i="down"></i></button>
+    <button id="settings" aria-label="Einstellungen"><i data-i="settings"></i><span>Einstellungen</span></button>
+    <button id="debug" hidden aria-label="Debug"><i data-i="debug"></i><span>Debug</span></button>
+    <button id="panelToggle" aria-label="Chat und Live-Feed einblenden" title="Chat und Live-Feed"><i data-i="chat"></i><b hidden></b></button>
+    <button id="link" title="Signalquellen öffnen" aria-label="Signalquellen öffnen"><i data-i="radio"></i><span>Lokaler Feed</span></button>
+  </div>
+</header>
+<div id="layout">
+  <main>
+    <div id="room">
+      <button id="boss" class="lead" aria-label="Agent - Codex"></button>
+      <button id="assistant" class="lead" aria-label="Agent - Herbert"></button>
+      <div id="left" class="wing"></div>
+      <section id="workflow"></section>
+      <aside id="right" aria-label="Studiomodule">
+        <section class="usage-card" aria-labelledby="usageTitle">
+          <div class="usage-head">
+            <h2 id="usageTitle"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M2 12h4v9H2zm8-5h4v14h-4zm8-5h4v19h-4z"/></svg>Token Usage</h2>
+            <span id="usageSignal" role="status">Prüfe …</span>
+          </div>
+          <div class="usage-content">
+            <div class="usage-total">
+              <div class="usage-line"><span id="usageTask">Codex · Hauptchat</span><time id="usageTime"></time></div>
+              <div class="usage-value"><strong id="usageTotal">–</strong> Tokens</div>
+              <div class="usage-line">
+                <span id="usageBudgetLabel">Kein Aufgabenbudget</span>
+                <button id="usageEdit" aria-label="Aufgabenbudget bearbeiten">Budget</button>
+              </div>
+              <div class="usage-track" id="usageBudgetBar" hidden><i></i></div>
+            </div>
+            <div class="usage-stats">
+              <div><span>Eingabe</span><b id="usageInput">–</b></div>
+              <div><span>Ausgabe</span><b id="usageOutput">–</b></div>
+              <div class="usage-cache"><span>Davon im Cache</span><b id="usageCached" title="In der Eingabe bereits enthalten"></b></div>
+            </div>
+            <div id="quota">
+              <div class="usage-line"><h3>Codex-Kontingent</h3><span id="quotaLabel">Genutzt</span></div>
+              <div id="quotaWindows">Noch keine Meldung</div>
+            </div>
+          </div>
+        </section>
+        <section class="module-empty" aria-label="Freier Modulplatz">
+          <svg width="32" height="32" viewBox="0 0 32 32" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+            <path d="M3 9V3h6m14 0h6v6M3 23v6h6m14 0h6v-6"/><path d="M10 16h12m-6-6v12"/>
+          </svg>
+          <span>Freier Modulplatz</span>
+        </section>
+      </aside>
+      <dialog id="budgetDialog" aria-labelledby="budgetTitle">
+        <form method="dialog">
+          <h2 id="budgetTitle">Aufgabenbudget</h2>
+          <p>Der Zähler erfasst den aktuellen Auftrag im Codex-Hauptchat. Eingaben aus dem Cache zählen einmal. Andere Chats und Unteragenten bleiben außen vor.</p>
+          <label>Token-Limit für die Anzeige<input name="budget" type="number" min="1" max="999999999999" step="1" placeholder="Ohne Limit" inputmode="numeric"></label>
+          <p>Bei 80 % erscheint eine Warnung. Der Auftrag läuft weiter. Ein neuer Auftrag beginnt ohne Budget.</p>
+          <div><button value="cancel" formnovalidate>Abbrechen</button><button value="save">Speichern</button></div>
+        </form>
+      </dialog>
+      <img id="missing" alt="" src="/c2/missing.png" hidden>
+    </div>
+  </main>
+  <div id="board" hidden></div>
+  <aside id="side">
+    <div class="tabs">
+      <button id="threadTab" aria-controls="threadPanel" aria-pressed="false"><i data-i="code"></i><span>Codex-Chat<small>Projektverlauf</small></span></button>
+      <button id="chatTab" aria-controls="chatPanel" aria-pressed="true"><i data-i="chat"></i><span>Studio-Chat<small>Eigenständig</small></span></button>
+      <button id="herbertTab" aria-controls="herbertPanel" aria-pressed="false"><i data-i="staff"></i><span>Herbert<small>Platzhalter</small></span></button>
+      <button id="feedTab" aria-controls="feed" aria-pressed="false"><i data-i="pulse"></i><span>Live-Feed<small>Aktivität</small></span><b id="unread" hidden>0</b></button>
+      <button id="panelClose" aria-label="Seitenleiste schließen"><i data-i="close"></i></button>
+    </div>
+    <section id="chatPanel"></section>
+    <section id="threadPanel" class="tc-panel" hidden></section>
+    <section id="herbertPanel" class="tc-panel" hidden></section>
+    <button id="recent" hidden></button>
+    <section id="feed" hidden>
+      <div class="feedTitle"><h2>Aktivität</h2><button id="history" title="Zeitleiste öffnen"><i data-i="clock"></i><time id="time"></time> Wien</button></div>
+      <div class="filters">
+        <button class="chosen" data-choice="all">Alle</button><button data-choice="codex">Codex</button>
+        <button data-choice="herbert">Herbert</button><button data-choice="team">Team</button>
+      </div>
+      <div id="stream" role="log" aria-label="Aktivitäten"></div>
+      <button id="sources"><i data-i="radio"></i><span>Quellen und Signale</span><i data-i="next"></i></button>
+    </section>
+  </aside>
+</div>
+<dialog id="modal"><button id="close" aria-label="Schließen">×</button><article></article></dialog>
+<div id="toast" role="status" hidden></div>
+<script src="setup.js"></script>
+<script src="format.js"></script><script src="media.js"></script><script src="workflow-tools.js"></script>
+<script src="board.js"></script><script src="office.js"></script><script src="team.js"></script>
+<script src="app.js"></script><script src="lead-motion.js"></script><script src="c2.js"></script><script src="chat.js"></script>
+<script src="conversations.js"></script>
+<script src="usage.js"></script>
+</body></html>

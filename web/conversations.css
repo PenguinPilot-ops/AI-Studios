@@ -1,0 +1,69 @@
+/* Beta 1.1 • conversations, assignment and activity stay separate. */
+#side .tabs{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:4px;padding:4px;margin:10px 12px}
+#side .tabs button[aria-controls]{padding:7px 5px;line-height:1.2;font-size:14px;gap:6px;min-width:0;justify-content:flex-start;padding-left:9px}
+.tabs button span{text-align:left}
+.tabs small,.who span{display:block;color:#cebfdb;font-size:11.5px;margin-top:3px;font-weight:500}
+.tabs i{color:var(--a)}
+.tabs svg{width:16px}
+#feedTab{position:relative}
+#feedTab b{position:absolute;top:3px;right:3px}
+#side{--pad:clamp(13px,1.15vw,23px)}
+#side .ch-head{padding:6px var(--pad) 12px;font-size:16px}
+#side .ch-empty{margin-top:24px}
+#side .ch-log{padding-block:14px}
+#side .ch-meta{font-size:12px}
+#side .ch-head .ch-avatar,.tc-peng{width:39px;height:39px;flex-shrink:0}
+.tc-peng{background:#452c4a url('/c2/herbert.png') 0 0/400% 200%;border-radius:11px;border:1px solid #6f516c}
+.tc-panel{display:flex;flex-direction:column;min-height:0;flex:1}
+.who{flex:1;min-width:0;overflow-wrap:anywhere}
+.who span{font-size:13px}
+#tcLink[data-ready=true],#chWho[data-ready=true]{color:#87ead4}
+#tcLink[data-ready=false],#chWho[data-ready=false]{color:#ffcb87}
+.tc-scroll{overflow:auto;scrollbar-width:thin;padding:15px var(--pad);flex:1;overflow-wrap:anywhere;line-height:1.52;font-size:15px}
+.tc-panel p{color:#d2c8e1;font-size:14px;margin:12px 0}
+.tc-panel button,.ch-target button{font-size:13px;color:var(--a);padding:8px 7px}
+.tc-panel button:hover{background:#594060}
+.tc-panel input,.tc-panel textarea,.tc-panel select{width:100%;margin-block:8px;font-size:15px}
+.tc-panel label{display:block;margin-top:18px;font-size:14px;color:#eddfef;font-weight:600}
+.tc-panel textarea{resize:vertical;min-height:62px;max-height:34dvh}
+.tc-panel details{font-size:14px;padding-block:12px;border-block:1px solid var(--edge)}
+.tc-panel summary{cursor:pointer;color:var(--a);font-weight:600}
+.tc-panel button.tc-main{background:var(--a);color:var(--bg);font-size:14px;font-weight:700;padding:10px 12px}
+.tc-panel button.tc-main:hover:not(:disabled){background:#ffe0b6}
+#tcConnect,#hbOpen{width:100%;margin-top:8px}
+.tc-row,.ch-target{display:flex;align-items:center;justify-content:space-between;gap:4px;flex-wrap:wrap}
+.ch-target{font-size:12px;font-weight:600;color:#ded6ef;line-height:1.4;margin-bottom:3px}
+.ch-target span{flex:1;min-width:95px;overflow-wrap:anywhere}
+.ch-target button{white-space:nowrap}
+#tcPrompt{background:transparent;outline:0;border:none;font-size:16px;margin:0;padding:4px}
+#tcAttachment{overflow:hidden;text-overflow:ellipsis;white-space:nowrap;max-width:100%;background:#492a4d}
+#tcStatus:not(:empty),#hbState{font-size:13px;color:var(--a);margin:7px 0}
+.tc-panel .tc-hint{color:#c6bbd1;font-size:12px;line-height:1.4;margin:8px 0}
+#tcReader>.tc-row{margin:-8px -6px 6px}
+#tcReader>.tc-row button{padding-inline:5px;font-size:12px}
+#tcLog .ch-add{margin-top:10px}
+#tcLog .tc-time{color:#d8c8ed;font-size:11px;display:block;margin:3px 0 6px;font-variant-numeric:tabular-nums}
+#tcLog .ch-user{display:block;margin:14px 0 16px 18px;padding:10px 14px}
+#tcLog .ch-pre{font-size:14px;line-height:1.55}
+#tcNotice{background:#402f50;color:#ffdeaa;border-radius:9px;padding:6px 9px;font-size:13px}
+#tcNotice button{font-weight:bold;text-decoration:underline}
+#tcReader>.tc-identity{padding:7px 0;background:var(--card);border-radius:8px;text-align:center}
+#threadPanel .ch-target span{white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+#threadPanel .tc-scroll{overflow-anchor:none}
+.tc-reply{margin-bottom:20px}
+#tcInfo{font-size:13px;color:#deccea}
+.tc-identity{font-size:13px;font-weight:600;line-height:1.45;color:#d9caed;margin-bottom:12px}
+@media(max-width:1120px){
+ #side .tabs{grid-template-columns:repeat(2,minmax(0,1fr)) 32px;margin-inline:8px}
+ #side .tabs #panelClose{grid-column:3;grid-row:1/3;align-self:start;padding:7px}
+}
+@media(max-width:360px),(min-width:1121px) and (max-width:1630px){
+ #side .tabs button[aria-controls]{font-size:13px;padding:7px 4px;justify-content:center}
+ #side .tabs i[data-i]{display:none}
+}
+@media(max-height:730px){
+ #side .tabs{margin-block:5px}#side .tabs small{display:none}
+ #side .ch-empty{margin-top:10px}#side .ch-empty h3{font-size:17px}
+ #side #recent{padding:9px}#side .ch-head{padding-block:4px}
+ #side .tc-panel textarea,#side #chPrompt{min-height:44px}
+}
